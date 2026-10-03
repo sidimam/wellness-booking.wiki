@@ -1,0 +1,22 @@
+# Server di casa (wellness-gateway)
+
+Dalla versione 1.1 Wellness Booking può lavorare in due modi:
+
+| | Solo iPhone | Con il gateway di casa (consigliato) |
+|---|---|---|
+| Chi prenota | l'app, solo in primo piano | il container **wellness-gateway** su Unraid, 24 ore su 24 |
+| Osservazione posti liberi | solo con app aperta | continua, anche a iPhone spento |
+| Profili | uno (le credenziali nell'iPhone) | tutta la famiglia (credenziali cifrate sul NAS) |
+| Notifiche | locali | push APNs prioritarie, anche su Apple Watch |
+| Disdetta | sì | sì, anche delle prenotazioni fatte dall'app/sito Technogym |
+
+## Collegamento
+Altro → **Server di casa**: indirizzo (`https://booking.manieridimambro.it` o l'IP del NAS sulla LAN, es. `http://192.168.0.100:8585`), nome utente e password del gateway (non quelle di mywellness). Il login rilascia un token per questo iPhone, salvato nel Keychain; il token APNs viene registrato sul gateway per le notifiche.
+
+## Cosa cambia nell'app
+- **Lezioni**: elenco del profilo selezionato (menu profilo in alto se ce n'è più d'uno), con immagini, posti e stato. "Prenota questa" / "Ogni settimana" creano la richiesta sul gateway.
+- **Prenotazioni**: stato del gateway (profilo, prenotazioni attive x/5, prossimo controllo), lezioni seguite da tutti i profili visibili, e la sezione **Prenotate su mywellness** con tutte le prenotazioni attive del profilo, incluse quelle fatte dall'app o dal sito Technogym: scorri a sinistra per **disdire**. Una disdetta fatta su mywellness viene rilevata dal gateway (stato *Disdetta*, nessuna riprenotazione).
+- **Altro**: Profili mywellness (aggiungi/rimuovi/rifai login), Scheduler e osservazione del gateway (regole di apertura, anticipo, intervallo: modificabili dall'amministratore), registro del gateway, notifica di prova dal server.
+- Il motore locale resta spento: niente schermo acceso, niente promemoria.
+
+Documentazione del container: <https://github.com/sidimam/wellness-gateway/wiki>.

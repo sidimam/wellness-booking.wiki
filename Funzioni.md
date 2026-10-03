@@ -1,5 +1,7 @@
 # Funzioni
 
+> **1.1 (build 2)**: modalità **server di casa** (wellness-gateway): profili multipli, prenotazione 24h/24, disdetta anche delle prenotazioni fatte su mywellness, sincronizzazione delle disdette esterne, push APNs. Immagini delle classi. App solo iPhone + Apple Watch (niente iPad).
+
 ## Lezioni
 - Dopo il login l'app mostra **tutte** le lezioni del centro nei prossimi N giorni (default 14), raggruppate per giorno, con orario, istruttore, sala, posti liberi e stato: *Prenotata*, *In lista d'attesa*, *Piena · lista d'attesa*, *Apre sab 10 ott alle 05:00*, *Non prenotabile online*.
 - Ricerca per nome, istruttore o sala; filtro "Solo prenotabili online".

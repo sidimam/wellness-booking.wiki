@@ -1,5 +1,6 @@
 **Wellness Booking**
 - [Home](Home)
+- [Server di casa](Server-di-casa)
 - [Funzioni](Funzioni)
 - [Come funziona la prenotazione](Come-funziona-la-prenotazione)
 - [Installazione su iPhone](Installazione-su-iPhone)
