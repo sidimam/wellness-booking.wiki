@@ -1,0 +1,43 @@
+# Funzioni
+
+## Lezioni
+- Dopo il login l'app mostra **tutte** le lezioni del centro nei prossimi N giorni (default 14), raggruppate per giorno, con orario, istruttore, sala, posti liberi e stato: *Prenotata*, *In lista d'attesa*, *Piena · lista d'attesa*, *Apre sab 10 ott alle 05:00*, *Non prenotabile online*.
+- Ricerca per nome, istruttore o sala; filtro "Solo prenotabili online".
+- **Tocca una lezione** per aprire la scheda con lo **scheduler** (quando l'app prenoterà) e attivare la prenotazione automatica *solo per quella data* oppure *ogni settimana* (stesso giorno e ora).
+- **Tocca il cerchio** a sinistra per selezionarne più di una e aggiungerle insieme.
+
+## Scheduler
+- Prenota nell'istante di apertura comunicato dal centro per ogni lezione (`bookingOpensOn`, per Wellness Town 3 giorni prima alle 05:00).
+- **Giorni prima** e **ora di apertura** regolabili in Altro → Scheduler; con "Segui l'orario del centro" spento l'app usa solo i valori impostati.
+- Anticipo in millisecondi (default 300 ms) e durata dei ritentativi ravvicinati dopo l'apertura (default 120 s, ogni 1,5 s).
+- Promemoria 3 minuti prima dell'apertura (notifica prioritaria).
+
+## Osservazione (ex "watchdog")
+- La lista d'attesa di mywellness **non prenota da sola**: avvisa soltanto. L'app quindi entra in lista d'attesa e interroga il calendario a intervalli regolari (default 30 s, più fitti nelle ultime ore utili prima della scadenza di disdetta di 2 h) e chiama `Book` nell'istante in cui compare un posto libero.
+- Notifica **prioritaria** (Time Sensitive) a prenotazione riuscita e quando compare un posto libero.
+
+## Limite prenotazioni attive
+- Default 5 (regola di Wellness Town), modificabile in Altro → Centro.
+- Il conteggio include anche le prenotazioni fatte direttamente su mywellness: il calendario viene letto con il login dell'utente e ogni lezione riporta `isParticipant`.
+
+## Ricorrenze
+- Una regola settimanale (nome + giorno + ora) aggancia automaticamente le nuove occorrenze appena compaiono in calendario.
+
+## Notifiche
+- Normali e prioritarie (Time Sensitive: passano Focus e Non disturbare, compaiono su Apple Watch). Notifica di prova in Altro → Notifiche.
+
+## Apple Watch
+- Stato delle lezioni seguite, pulsanti Avvia/Ferma e Aggiorna (WatchConnectivity). Le notifiche arrivano al polso con il mirroring di iOS.
+
+## Widget
+- Home: piccolo, medio, grande. Lock screen / StandBy: circolare, rettangolare, inline. Mostrano prossime lezioni, stato e contatore prenotazioni.
+
+## Siri, Comandi rapidi, Action Button
+- App Intents: *Avvia prenotazioni automatiche*, *Ferma*, *Stato prenotazioni*, *Aggiorna calendario lezioni*. Frasi: "Avvia Wellness Booking", "Stato prenotazioni Wellness Booking".
+- Azioni rapide dall'icona in Home (pressione lunga): Avvia/Ferma, Prenotazioni, Lezioni.
+
+## Altro
+- Account mywellness (Keychain, compatibile con il riempimento automatico delle Password di iCloud).
+- Colore app con icona alternativa (7 colori, Icon Composer per iOS 26+), tema chiaro/scuro/sistema, lingua (italiano, inglese, spagnolo, francese, tedesco).
+- Sincronizzazione iCloud di impostazioni e lezioni (non della password).
+- Registro attività esportabile, walkthrough, versione e build.
