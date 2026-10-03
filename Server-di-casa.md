@@ -13,6 +13,9 @@ Dalla versione 1.1 Wellness Booking può lavorare in due modi:
 ## Collegamento
 Altro → **Server di casa**: indirizzo (`https://booking.manieridimambro.it` o l'IP del NAS sulla LAN, es. `http://192.168.0.100:8585`), nome utente e password del gateway (non quelle di mywellness). Il login rilascia un token per questo iPhone, salvato nel Keychain; il token APNs viene registrato sul gateway per le notifiche.
 
+## Cloudflare Access (opzionale)
+Se l'indirizzo pubblico del gateway è protetto da Cloudflare Access, attiva **Connessione tramite Cloudflare Access** nel form del server e incolla **Client ID** e **Client Secret** del service token (Zero Trust → Access → Service Auth), come in Unraid Drive. L'app li invia come intestazioni `CF-Access-Client-Id` / `CF-Access-Client-Secret` su ogni richiesta; si modificano da Altro → Cloudflare Access. Senza Access (consigliato per `booking.manieridimambro.it`) basta il login del gateway.
+
 ## Cosa cambia nell'app
 - **Lezioni**: elenco del profilo selezionato (menu profilo in alto se ce n'è più d'uno), con immagini, posti e stato. "Prenota questa" / "Ogni settimana" creano la richiesta sul gateway.
 - **Prenotazioni**: stato del gateway (profilo, prenotazioni attive x/5, prossimo controllo), lezioni seguite da tutti i profili visibili, e la sezione **Prenotate su mywellness** con tutte le prenotazioni attive del profilo, incluse quelle fatte dall'app o dal sito Technogym: scorri a sinistra per **disdire**. Una disdetta fatta su mywellness viene rilevata dal gateway (stato *Disdetta*, nessuna riprenotazione).
