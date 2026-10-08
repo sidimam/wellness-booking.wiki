@@ -15,7 +15,7 @@
 - Promemoria 3 minuti prima dell'apertura (notifica prioritaria).
 
 ## Osservazione (ex "watchdog")
-- La lista d'attesa di mywellness **non prenota da sola**: avvisa soltanto (e chi è in lista corre a prenotare). Con il server di casa (gateway ≥ 0.1.15) l'osservazione legge i posti liberi dal **calendario pubblico**, senza usare il tuo account, ogni 15 s e ogni 3 s nelle ultime 4 ore (valori modificabili in Altro → Scheduler e osservazione), e chiama `Book` nell'istante in cui compare un posto, con 3 tentativi ravvicinati. In modalità locale (app senza gateway) l'intervallo è quello impostato nell'app.
+- La lista d'attesa di mywellness **non prenota da sola**: avvisa soltanto (e chi è in lista corre a prenotare). Con il server di casa (gateway ≥ 0.1.15) l'osservazione legge i posti liberi dal **calendario pubblico**, senza usare il tuo account, ogni 15 s e ogni 3 s nelle ultime 4 ore (valori modificabili da ogni utente in Altro → Scheduler e osservazione: sono impostazioni personali, le predefinite le decide l'amministratore), e chiama `Book` nell'istante in cui compare un posto, con 3 tentativi ravvicinati. In modalità locale (app senza gateway) l'intervallo è quello impostato nell'app.
 - Notifica **prioritaria** (Time Sensitive) a prenotazione riuscita e quando compare un posto libero.
 
 ## Limite prenotazioni attive
