@@ -44,4 +44,5 @@
 - Colore app con icona alternativa (7 colori, Icon Composer per iOS 26+), tema chiaro/scuro/sistema, lingua (italiano, inglese, spagnolo, francese, tedesco).
 - Sincronizzazione iCloud di impostazioni e lezioni (non della password).
 - Registro attività esportabile, walkthrough, versione e build.
-- **Il mio profilo mywellness** (con il server di casa): foto, nome, nickname, email, centro, contatori e tutti i dati che Technogym restituisce al login (genere, data di nascita, lingua, unità di misura, ecc.), con il pulsante per rifare il login e aggiornarli.
+- **Il mio profilo mywellness** (con il server di casa): foto, nome, nickname, email, contatori e tutti i dati che Technogym restituisce al login (genere, data di nascita, lingua, unità di misura, ecc.), con il pulsante per rifare il login e aggiornarli.
+- **Più centri Technogym** per lo stesso account mywellness: nella scheda profilo la sezione *Centri* elenca i centri collegati (contatori per centro), con **Aggiungi centro** (URL del widget, es. `wellnesstown`) e rimozione a scorrimento; quando i centri sono più d'uno, in Lezioni e Prenotazioni compare in alto il menu per cambiare centro. Ogni centro ha calendario, lezioni seguite e limite propri.
