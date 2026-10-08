@@ -19,7 +19,7 @@ Se l'indirizzo pubblico del gateway è protetto da Cloudflare Access, attiva **C
 ## Cosa cambia nell'app
 - **Lezioni**: elenco del profilo selezionato (menu profilo in alto se ce n'è più d'uno), con immagini, posti e stato. "Prenota questa" / "Ogni settimana" creano la richiesta sul gateway.
 - **Prenotazioni**: stato del gateway (profilo, prenotazioni attive x/5, prossimo controllo), lezioni seguite da tutti i profili visibili, e la sezione **Prenotate su mywellness** con tutte le prenotazioni attive del profilo, incluse quelle fatte dall'app o dal sito Technogym: scorri a sinistra per **disdire**. Una disdetta fatta su mywellness viene rilevata dal gateway (stato *Disdetta*, nessuna riprenotazione).
-- **Altro**: Profili mywellness (aggiungi/rimuovi/rifai login), Scheduler e osservazione del gateway (regole di apertura, anticipo, intervallo: modificabili dall'amministratore), registro del gateway, notifica di prova dal server.
+- **Altro**: **Il mio profilo mywellness** (scheda con foto e tutti i dati Technogym dell'utente collegato), Profili mywellness per l'amministratore (aggiungi/rimuovi/rifai login), Scheduler e osservazione del gateway (regole di apertura con quota per regola, anticipo, ritmo dell'osservazione normale e vicino alla lezione: modificabili dall'amministratore), registro del gateway, notifica di prova dal server.
 - Il motore locale resta spento: niente schermo acceso, niente promemoria.
 
 Documentazione del container: <https://github.com/sidimam/wellness-gateway/wiki>.

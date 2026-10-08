@@ -15,11 +15,12 @@
 - Promemoria 3 minuti prima dell'apertura (notifica prioritaria).
 
 ## Osservazione (ex "watchdog")
-- La lista d'attesa di mywellness **non prenota da sola**: avvisa soltanto. L'app quindi entra in lista d'attesa e interroga il calendario a intervalli regolari (default 30 s, più fitti nelle ultime ore utili prima della scadenza di disdetta di 2 h) e chiama `Book` nell'istante in cui compare un posto libero.
+- La lista d'attesa di mywellness **non prenota da sola**: avvisa soltanto (e chi è in lista corre a prenotare). Con il server di casa (gateway ≥ 0.1.15) l'osservazione legge i posti liberi dal **calendario pubblico**, senza usare il tuo account, ogni 15 s e ogni 3 s nelle ultime 4 ore (valori modificabili in Altro → Scheduler e osservazione), e chiama `Book` nell'istante in cui compare un posto, con 3 tentativi ravvicinati. In modalità locale (app senza gateway) l'intervallo è quello impostato nell'app.
 - Notifica **prioritaria** (Time Sensitive) a prenotazione riuscita e quando compare un posto libero.
 
 ## Limite prenotazioni attive
-- Default 5 (regola di Wellness Town), modificabile in Altro → Centro.
+- Default 5 (regola di Wellness Town), modificabile in Altro → Centro (o per profilo sul gateway).
+- Le lezioni coperte da una regola con un massimo proprio (es. Reformer 3) hanno una **quota separata** e non contano nel limite 5. Il contatore mostra "Prenotazioni attive x/5 · Reformer a/3".
 - Il conteggio include anche le prenotazioni fatte direttamente su mywellness: il calendario viene letto con il login dell'utente e ogni lezione riporta `isParticipant`.
 
 ## Ricorrenze
@@ -43,3 +44,4 @@
 - Colore app con icona alternativa (7 colori, Icon Composer per iOS 26+), tema chiaro/scuro/sistema, lingua (italiano, inglese, spagnolo, francese, tedesco).
 - Sincronizzazione iCloud di impostazioni e lezioni (non della password).
 - Registro attività esportabile, walkthrough, versione e build.
+- **Il mio profilo mywellness** (con il server di casa): foto, nome, nickname, email, centro, contatori e tutti i dati che Technogym restituisce al login (genere, data di nascita, lingua, unità di misura, ecc.), con il pulsante per rifare il login e aggiornarli.
