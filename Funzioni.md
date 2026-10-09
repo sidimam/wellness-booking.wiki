@@ -24,6 +24,7 @@
 - Il conteggio include anche le prenotazioni fatte direttamente su mywellness: il calendario viene letto con il login dell'utente e ogni lezione riporta `isParticipant`.
 
 ## Ricorrenze
+- Con il server di casa, *Rimuovi* e *Stop ricorrenza* disdicono anche su mywellness (prenotazione o lista d'attesa) le lezioni rimosse, dopo conferma.
 - Una regola settimanale (nome + giorno + ora) aggancia automaticamente le nuove occorrenze appena compaiono in calendario.
 
 ## Notifiche
