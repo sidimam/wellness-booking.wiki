@@ -23,6 +23,11 @@
 - Le lezioni coperte da una regola con un massimo proprio (es. Reformer 3) hanno una **quota separata** e non contano nel limite 5. Il contatore mostra "Prenotazioni attive x/5 · Reformer a/3".
 - Il conteggio include anche le prenotazioni fatte direttamente su mywellness: il calendario viene letto con il login dell'utente e ogni lezione riporta `isParticipant`.
 
+## Persone del centro (con il server di casa, dalla 1.2.0)
+- Nella scheda di una lezione la sezione **Partecipanti**: iscritti letti dal vivo da mywellness con foto, nickname, quando si sono iscritti, postazione, e "visto N volte" dallo storico del gateway; i profili privati restano anonimi.
+- In Altro → **Persone del centro**: la **classifica MOVEs** settimanale e mensile del centro (la stessa dell'app Technogym → Sfide, con i periodi passati) e i **compagni di corso** visti nelle lezioni che segui, con ricerca; toccando una persona si apre la scheda con lezioni frequentate, posizioni in classifica e presenze registrate.
+- I dati sono quelli pubblici di mywellness (nickname, foto, profilo privato) e restano nel database SQLite del gateway sul NAS (`people.db`); il gateway li legge a bassa frequenza, senza toccare la prenotazione.
+
 ## Ricorrenze
 - Con il server di casa, *Rimuovi* e *Stop ricorrenza* disdicono anche su mywellness (prenotazione o lista d'attesa) le lezioni rimosse, dopo conferma.
 - Una regola settimanale (nome + giorno + ora) aggancia automaticamente le nuove occorrenze appena compaiono in calendario.
