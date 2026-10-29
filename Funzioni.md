@@ -20,7 +20,9 @@
 
 ## Limite prenotazioni attive
 - Default 5 (regola di Wellness Town), modificabile in Altro → Centro (o per profilo sul gateway).
-- Le lezioni coperte da una regola con un massimo proprio (es. Reformer 3) hanno una **quota separata** e non contano nel limite 5. Il contatore mostra "Prenotazioni attive x/5 · Reformer a/3".
+- Le lezioni coperte da una regola con un massimo proprio (es. Reformer 3) hanno una **quota separata** e non contano nel limite 5. Il contatore mostra "Prenotazioni attive x/5 · Reformer a/3 (sett. b/2)".
+- **Limite settimanale** per regola (es. Reformer: massimo 2 a settimana, lunedì–domenica, contando anche le prenotazioni fatte dall'app Technogym).
+- **Regole con data di validità**: dal 1° novembre 2026 la Reformer apre sempre 3 giorni prima ma alle **07:00** invece che alle 05:00. Sul gateway ci sono due regole Reformer (05:01 sempre, 07:01 dal 1/11): vale quella con la data più recente già raggiunta nel giorno di apertura. In più il gateway non prova mai prima dell'apertura comunicata dal centro.
 - Il conteggio include anche le prenotazioni fatte direttamente su mywellness: il calendario viene letto con il login dell'utente e ogni lezione riporta `isParticipant`.
 
 ## Persone del centro (con il server di casa, dalla 1.2.0)
