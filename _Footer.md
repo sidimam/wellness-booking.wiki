@@ -1,1 +1,1 @@
-Wellness Booking · © 2026 Simone Di Mambro · Licenza MIT · [Codice](https://github.com/sidimam/wellness-booking)
+Wellness Booking · © 2026 Simone Di Mambro · MIT licence · [Code](https://github.com/sidimam/wellness-booking)

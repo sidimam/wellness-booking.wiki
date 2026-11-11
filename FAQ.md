@@ -1,13 +1,18 @@
 # FAQ
 
-**Perché alle 5 la prenotazione non è partita?** iOS non esegue l'app in background a orari precisi: all'apertura l'app deve essere in primo piano (vedi [Limiti di iOS in background](Limiti-di-iOS-in-background)). Ricevi comunque un promemoria 3 minuti prima.
+**Why didn't the booking start at 5 o'clock?** iOS does not run the app in the background at precise times: at opening time the
+app must be in the foreground (see [iOS background limits](iOS-background-limits)). You still get a reminder 3 minutes before.
+With the [home server](Home-server) this does not apply.
 
-**La classe è piena, che succede?** L'app ti mette in lista d'attesa e passa in osservazione: controlla i posti ogni N secondi e prenota appena se ne libera uno, avvisandoti con una notifica prioritaria.
+**The class is full, what happens?** The app puts you on the waiting list and starts watching: it checks the places every N
+seconds and books as soon as one frees up, telling you with a high-priority notification.
 
-**Posso prenotare più di 5 lezioni?** No: è il limite del centro. Lo puoi cambiare in Altro → Centro se la palestra lo modifica.
+**Can I book more than 5 classes?** No: that is the centre's limit. You can change it in More → Centre if the gym changes it.
 
-**L'app funziona con altri centri mywellness?** Sì: in Altro → Centro inserisci l'URL del widget (la parte dopo `facility/`). Le regole di apertura vengono lette dall'API.
+**Does the app work with other mywellness centres?** Yes: in More → Centre enter the widget URL (the part after `facility/`).
+Opening rules are read from the API.
 
-**Serve il login?** Sì, per prenotare e per sapere quali lezioni hai già prenotato. Il calendario è visibile anche senza login.
+**Do I need to sign in?** Yes, to book and to know which classes you have already booked. The calendar is visible without signing
+in.
 
-**L'account ha la verifica in due passaggi.** Il login API restituisce `MfaRequired`: al momento non è supportato.
+**My account has two-step verification.** The sign-in API returns `MfaRequired`: this is not supported yet.
