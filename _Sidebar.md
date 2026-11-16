@@ -9,3 +9,4 @@
 - [mywellness API](mywellness-API)
 - [Privacy](Privacy)
 - [FAQ](FAQ)
+- [Changelog](Changelog)

@@ -19,5 +19,6 @@ catalogues, intermediate servers or ads.
 - **[mywellness API](mywellness-API)** — endpoints derived from the official widget
 - **[Privacy](Privacy)** — which data the app handles and where it stores it
 - **[FAQ](FAQ)**
+- **[Changelog](Changelog)** — what changed in every TestFlight build
 
 Code: <https://github.com/sidimam/wellness-booking> · MIT licence.
