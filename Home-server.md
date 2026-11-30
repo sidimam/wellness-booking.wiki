@@ -16,12 +16,12 @@ gateway user name and password (not the mywellness ones). Signing in issues a to
 APNs token is registered with the gateway for notifications.
 
 ## Cloudflare Access and other headers (optional)
-If the gateway's public address is protected by Cloudflare Access, turn on **Connect through Cloudflare Access** in the server
-form: the two headers `CF-Access-Client-Id` and `CF-Access-Client-Secret` are already listed, paste the service token's
-**Client ID** and **Client Secret** (Zero Trust → Access → Service Auth) as their values. With **Add header** (or **+** at the
-top of the page) you add any other header your proxy needs; swipe left to remove one. The app sends every header with a name
-and a value on each request to the gateway; with the switch off they stay saved but are not sent. Secret-looking values
-(secret, token, key, auth, password) are hidden behind the eye button, and everything stays in this iPhone's Keychain.
+If the gateway's public address is protected by Cloudflare Access, the server form already lists the two headers
+`CF-Access-Client-Id` and `CF-Access-Client-Secret`: paste the service token's **Client ID** and **Client Secret**
+(Zero Trust → Access → Service Auth) as their values. With **Add header** (or **+** at the top of the page) you add any other
+header your proxy needs; swipe left to remove one. There is no on/off switch: every header with a name and a value is sent
+on each request to the gateway, empty ones are not. Secret-looking values (secret, token, key, auth, password) are hidden
+behind the eye button, and everything stays in this iPhone's Keychain.
 Edit them later in More → **Headers** (the row shows how many are active). Without Access (recommended for
 `booking.manieridimambro.it`) the gateway sign-in is enough.
 
