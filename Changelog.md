@@ -3,12 +3,14 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
-## Next build (not on TestFlight yet)
+## 1.2.0 (26) — 2026-11-30
 - **Headers page** (More → Headers, and in the server form): the two default headers `CF-Access-Client-Id` and
   `CF-Access-Client-Secret` for Cloudflare Access, plus any other header added with **+** or *Add header*; swipe left to
   remove one. No on/off switch: every header with a name and a value is sent, empty ones are not. Warnings for missing or
   invalid names, headers the app sets itself and duplicates. The service token saved by builds up to 25 becomes the two
   default rows.
+- Fix: in the welcome walkthrough the two Cloudflare rows were missing on a fresh install (the list loaded only when the
+  off-screen *Connect to the gateway* button appeared); the server form there is also taller.
 
 ## Repository (2026-11-07 – 2026-11-16)
 - `scripts/release.sh` finds the App Store Connect kit relative to the repository instead of a fixed path.
