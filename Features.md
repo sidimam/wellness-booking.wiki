@@ -1,5 +1,8 @@
 # Features
 
+> **1.2 (build 26)**: **People of the club** (MOVEs leaderboard, classmates, member cards, class participants), gateway rules
+> with validity date, weekly limit and a second attempt, and the **Headers** page for Cloudflare Access and other headers.
+>
 > **1.1 (build 2)**: **home server** mode (wellness-gateway): multiple profiles, 24/7 booking, cancelling bookings made on
 > mywellness too, syncing external cancellations, APNs push. Class images. iPhone + Apple Watch only (no iPad).
 
@@ -75,6 +78,8 @@
   Spanish, French, German).
 - iCloud sync of settings and classes (not the password).
 - Exportable activity log, walkthrough, version and build.
+- **Headers** (with the home server): headers sent to the gateway on every request. `CF-Access-Client-Id` and
+  `CF-Access-Client-Secret` are ready for Cloudflare Access; add more with **+**. See [Home server](Home-server).
 - **My mywellness profile** (with the home server): photo, first and last name, nickname, email, gender, date of birth with age,
   language, units, member since, time zone, all formatted in the app's language; the user ID and other technical fields are in a
   collapsible *Technical data* section. A button signs in again and refreshes the data. The same card appears in the gateway's

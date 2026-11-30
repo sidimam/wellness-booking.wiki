@@ -12,7 +12,8 @@ App versions as uploaded to TestFlight (version and build). The repository keeps
 - Fix: in the welcome walkthrough the two Cloudflare rows were missing on a fresh install (the list loaded only when the
   off-screen *Connect to the gateway* button appeared); the server form there is also taller.
 
-## Repository (2026-11-07 – 2026-11-16)
+## Repository (2026-11-07 – 2026-11-30)
+- 2026-11-30: README ("Novità 1.2") and the Features page describe 1.2 and the Headers page.
 - `scripts/release.sh` finds the App Store Connect kit relative to the repository instead of a fixed path.
 - `changelog.md` in the repository, rebuilt from the git history: from now on every commit adds its entry there.
 
