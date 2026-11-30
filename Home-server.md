@@ -15,11 +15,15 @@ More → **Home server**: address (`https://booking.manieridimambro.it`, or the 
 gateway user name and password (not the mywellness ones). Signing in issues a token for this iPhone, stored in the Keychain; the
 APNs token is registered with the gateway for notifications.
 
-## Cloudflare Access (optional)
+## Cloudflare Access and other headers (optional)
 If the gateway's public address is protected by Cloudflare Access, turn on **Connect through Cloudflare Access** in the server
-form and paste the service token's **Client ID** and **Client Secret** (Zero Trust → Access → Service Auth), as in Unraid
-Drive. The app sends them as the `CF-Access-Client-Id` / `CF-Access-Client-Secret` headers on every request; edit them in
-More → Cloudflare Access. Without Access (recommended for `booking.manieridimambro.it`) the gateway sign-in is enough.
+form: the two headers `CF-Access-Client-Id` and `CF-Access-Client-Secret` are already listed, paste the service token's
+**Client ID** and **Client Secret** (Zero Trust → Access → Service Auth) as their values. With **Add header** (or **+** at the
+top of the page) you add any other header your proxy needs; swipe left to remove one. The app sends every header with a name
+and a value on each request to the gateway; with the switch off they stay saved but are not sent. Secret-looking values
+(secret, token, key, auth, password) are hidden behind the eye button, and everything stays in this iPhone's Keychain.
+Edit them later in More → **Headers** (the row shows how many are active). Without Access (recommended for
+`booking.manieridimambro.it`) the gateway sign-in is enough.
 
 ## What changes in the app
 - **Classes**: list for the selected profile/centre (menu at the top when there is more than one: the family's profiles for the

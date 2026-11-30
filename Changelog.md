@@ -3,6 +3,12 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## Next build (not on TestFlight yet)
+- **Headers page** (More → Headers, and in the server form): the *Connect through Cloudflare Access* switch with the two
+  default headers `CF-Access-Client-Id` and `CF-Access-Client-Secret`, plus any other header added with **+** or *Add header*;
+  swipe left to remove one. Warnings for missing or invalid names, headers the app sets itself and duplicates. With the switch
+  off the headers stay saved but are not sent. The service token saved by builds up to 25 becomes the two default rows.
+
 ## Repository (2026-11-07 – 2026-11-16)
 - `scripts/release.sh` finds the App Store Connect kit relative to the repository instead of a fixed path.
 - `changelog.md` in the repository, rebuilt from the git history: from now on every commit adds its entry there.
