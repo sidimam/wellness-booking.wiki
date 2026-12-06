@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 29)**: the header scrolls with the page and becomes a compact coloured bar, new **Black** app colour (teal
+> titles and icon), **Gateway security** in More for admins.
+>
 > **1.3 (build 28)**: look of the club's app (gradient header, class cards with image, time, duration and **BOOK**, large
 > class card with participants and "Maximum N participants"), new **Club** tab with closures and Italian national holidays:
 > on those days the gateway (≥ 0.2.16) does not try to book.
@@ -95,8 +98,13 @@
 
 ## More
 - mywellness account (Keychain, compatible with iCloud Passwords AutoFill).
-- App colour with alternate icon (7 colours, Icon Composer for iOS 26+), light/dark/system theme, language (Italian, English,
-  Spanish, French, German).
+- App colour with alternate icon (8 colours, Icon Composer for iOS 26+), light/dark/system theme, language (Italian, English,
+  Spanish, French, German). **Black** (since build 29) has a dark header with teal titles and buttons and a black icon with a
+  teal calendar. Since build 29 the coloured header scrolls with the page (iOS 18+): once the large title collapses a compact
+  bar in the same colour stays at the top.
+- **Gateway security** (with the home server, admins only, gateway ≥ 0.2.14, since build 29): the gateway's security level
+  and score (e.g. *Medium 88/100*), and a page with the checks grouped by area; tap a check for its detail and what to do.
+  Same data as the *Security level* card in the gateway's web UI.
 - iCloud sync of settings and classes (not the password).
 - Exportable activity log, walkthrough, version and build.
 - **Headers** (with the home server): headers sent to the gateway on every request. `CF-Access-Client-Id` and

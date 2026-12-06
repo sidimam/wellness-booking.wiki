@@ -3,6 +3,17 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (29) — 2026-12-06
+- **Header that scrolls with the page** (iOS 18+): the coloured band moves up with the large title and the content; once the
+  title collapses a compact bar in the same colour stays at the top and the cards slide under it. On iOS 17 the band stays as
+  before.
+- New app colour **Black**: dark header with teal titles and toolbar buttons, and an alternate icon in black with a teal
+  calendar (light, dark and tinted variants, plus the Icon Composer file for iOS 26+).
+- **Gateway security** (admins, gateway ≥ 0.2.14): More → Security shows the gateway's level and score; the page lists the
+  checks by area with their score, and each check opens its detail and what to do. Same data as the *Security level* card in
+  the web UI's Settings (`GET /api/v1/security`).
+- 20 new strings in en/es/fr/de.
+
 ## 1.3.0 (28) — 2026-12-06
 - **Look of the club's app**: gradient header in the app colour with large white titles (Classes, Bookings, Club, More),
   classes as cards with image, time chip, duration chip and a **BOOK** button (*this class only* / *every Monday at 16:30*),
