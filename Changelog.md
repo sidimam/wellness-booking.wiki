@@ -3,6 +3,27 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (28) — 2026-12-06
+- **Look of the club's app**: gradient header in the app colour with large white titles (Classes, Bookings, Club, More),
+  classes as cards with image, time chip, duration chip and a **BOOK** button (*this class only* / *every Monday at 16:30*),
+  status chips on followed classes; class card with large image, participants, *With INSTRUCTOR*, *Information* and a bottom
+  bar *Maximum N participants*.
+- **Club tab**: club notices with closures and Italian national holidays from gateway 0.2.16; admins add closures (days or a
+  time window), remove them and mark a holiday as open. With an older gateway the tab says it needs 0.2.16.
+- New **Club closed** state (purple) in Bookings (own section), Watch and widget; it does not count in the Bookings badge.
+  Closed days are greyed in Classes with a banner, and hidden by *Bookable online only*.
+- Fix: in home-server mode Classes did not recognise classes already followed (local id compared with the gateway id).
+- Bookings notes are transparent rows (the plain-list footer had a full-width white band); 67 new strings in
+  en/es/fr/de.
+
+## 1.2.0 (27) — 2026-12-06
+- Keychain items (mywellness credentials, gateway token, headers, push token) are now **this device only**: still readable in
+  the background after the first unlock, but no longer in backups or on the next iPhone. Items from older builds are converted
+  at launch. Restoring a backup on a new iPhone means connecting to the gateway again.
+- **Redirects to the gateway are not followed** (they would resend the custom headers and the Bearer token to the new address):
+  a 3xx is an error, with a Cloudflare Access message for `*.cloudflareaccess.com`.
+- Start/Stop booking from Siri, the Action Button and Shortcuts asks for Face ID or the passcode when the iPhone is locked.
+
 ## 1.2.0 (26) — 2026-11-30
 - **Headers page** (More → Headers, and in the server form): the two default headers `CF-Access-Client-Id` and
   `CF-Access-Client-Secret` for Cloudflare Access, plus any other header added with **+** or *Add header*; swipe left to

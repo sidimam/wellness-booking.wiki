@@ -36,6 +36,9 @@ Edit them later in More → **Headers** (the row shows how many are active). Wit
   waiting-list entry is withdrawn; *Stop recurrence* does the same for every future class in the series. The app asks for
   confirmation and shows the result; if cancelling is not possible (for example past the 2-hour limit) the class stays in the list
   with the error.
+- **Club** (gateway ≥ 0.2.16, app 1.3): the club's closures and Italian national holidays. On those days the gateway does not
+  try to book: followed classes show *Club closed* and resume by themselves if the closure is removed. The administrator adds
+  closures (days or a time window), removes them and marks a holiday as open; other users only see them.
 - **More**: **My mywellness profile** (card with photo and all the Technogym data of the signed-in user), mywellness Profiles
   for the administrator (add/remove/sign in again), the gateway's Scheduler and watching settings (opening rules with a quota per
   rule, lead time, watching pace normally and close to the class): these are **personal settings of each user**, administrator

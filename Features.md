@@ -1,5 +1,9 @@
 # Features
 
+> **1.3 (build 28)**: look of the club's app (gradient header, class cards with image, time, duration and **BOOK**, large
+> class card with participants and "Maximum N participants"), new **Club** tab with closures and Italian national holidays:
+> on those days the gateway (≥ 0.2.16) does not try to book.
+>
 > **1.2 (build 26)**: **People of the club** (MOVEs leaderboard, classmates, member cards, class participants), gateway rules
 > with validity date, weekly limit and a second attempt, and the **Headers** page for Cloudflare Access and other headers.
 >
@@ -11,9 +15,26 @@
   instructor, room, free places and status: *Booked*, *On waiting list*, *Full · waiting list*, *Opens Sat 10 Oct at 05:00*,
   *Not bookable online*.
 - Search by name, instructor or room; "Bookable online only" filter.
-- **Tap a class** to open its card with the **scheduler** (when the app will book) and turn on automatic booking *for that date
-  only* or *every week* (same day and time).
-- **Tap the circle** on the left to select several and add them together.
+- Since 1.3 classes are **cards** in the style of the club's app: image with the start time, name, status, instructor · room,
+  duration chip and a **BOOK** button that asks *this class only* or *every Monday at 16:30*. Classes already followed show a
+  coloured status chip instead.
+- **Tap a class** to open its card: large image, participants, *With INSTRUCTOR*, *Information*, the **scheduler** (when the app
+  will book) and a bottom bar with *Maximum N participants* and the button to book *for that date only* or *every week* (same day
+  and time).
+- **Select** in the top bar to pick several classes and add them together.
+- On a day when the club is closed a purple **Club closed** banner heads the day and its classes are greyed without BOOK.
+
+## Club closures (with the home server, gateway ≥ 0.2.16, since 1.3)
+- The **Club** tab lists the club notices: each closure with a date tile, reason, time (all day or a time window), source
+  (*National holiday*, *Club notice*, *Added by hand*) and how many followed classes it pauses. Holidays more than 60 days away
+  are in a collapsed group.
+- Italian national holidays are closed automatically (1/1, 6/1, Easter Sunday and Monday, 25/4, 1/5, 2/6, 15/8, 1/11, 8/12,
+  25/12, 26/12; no patron saints).
+- On closed days the gateway does not try to book or watch: followed classes become **Club closed** (purple, door icon) in
+  Bookings, on the Watch and in the widget, and go back to waiting by themselves if the closure is removed. Classes already
+  booked are not touched.
+- Gateway administrators add a closure with **+** (one or more days, all day or a time window, reason), remove it with a swipe,
+  and mark a holiday as open (then close it again).
 
 ## Scheduler
 - Books at the opening time the centre gives for each class (`bookingOpensOn`; for Wellness Town 3 days before at 05:00).
@@ -60,7 +81,7 @@
   notification in More → Notifications.
 
 ## Apple Watch
-- Status of followed classes, Start/Stop and Refresh buttons (WatchConnectivity). Notifications reach the wrist through iOS
+- Status of followed classes (including *Club closed*), Start/Stop and Refresh buttons (WatchConnectivity). Notifications reach the wrist through iOS
   mirroring.
 
 ## Widgets
