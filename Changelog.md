@@ -3,6 +3,15 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (30) — 2026-12-07
+- **People**: weekly MOVEs leaderboard only; the week/month switch is gone ("it isn't needed"). The past-weeks picker stays
+  when the gateway has saved periods. Header *Weekly MOVEs leaderboard · centre*.
+- **Empty leaderboard behind an (i)**: a short row (*No leaderboard saved yet*, *Last read failed* or *Empty leaderboard*)
+  and an (i) button with a popover (also on iPhone) explaining the gateway's last hourly read: time, error, or the empty
+  answer from mywellness for this centre. Uses `lastRead` from `/people/leaderboard` (gateway ≥ 0.2.20); older gateways
+  show *No leaderboard saved yet*.
+- 9 new strings in en/es/fr/de, 5 old ones removed.
+
 ## 1.3.0 (29) — 2026-12-06
 - **Header that scrolls with the page** (iOS 18+): the coloured band moves up with the large title and the content; once the
   title collapses a compact bar in the same colour stays at the top and the cards slide under it. On iOS 17 the band stays as

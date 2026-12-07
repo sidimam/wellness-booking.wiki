@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 30)**: People shows the **weekly** MOVEs leaderboard only (no week/month switch); when it is empty an (i)
+> explains the gateway's last read (time, empty answer or error).
+>
 > **1.3 (build 29)**: the header scrolls with the page and becomes a compact coloured bar, new **Black** app colour (teal
 > titles and icon), **Gateway security** in More for admins.
 >
@@ -68,9 +71,13 @@
 ## People at the centre (with the home server, since 1.2.0)
 - In a class card, the **Participants** section: attendees read live from mywellness with photo, nickname, when they signed up,
   station, and "seen N times" from the gateway's history; private profiles stay anonymous.
-- In More → **People at the centre**: the centre's weekly and monthly **MOVEs leaderboard** (the same as in the Technogym app →
-  Challenges, with past periods) and the **classmates** seen in the classes you follow, with search; tapping a person opens a card
-  with the classes they attend, leaderboard positions and recorded attendance.
+- In More → **People at the centre**: the centre's **weekly MOVEs leaderboard** (the same as in the Technogym app → Challenges,
+  with past weeks) and the **classmates** seen in the classes you follow, with search; tapping a person opens a card with the
+  classes they attend, leaderboard positions and recorded attendance. Since build 30 there is no week/month switch.
+- When the leaderboard is empty the row says so in a few words (*No leaderboard saved yet*, *Last read failed*, *Empty
+  leaderboard*) and the **(i)** opens the detail of the gateway's last hourly read (gateway ≥ 0.2.20): its time, and either the
+  error or the fact that mywellness answered with an empty leaderboard for this centre (its public service does not publish
+  that centre's MOVEs).
 - The data is mywellness public data (nickname, photo, private profile) and stays in the gateway's SQLite database on the NAS
   (`people.db`); the gateway reads it at low frequency, without touching booking.
 
