@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 32)**: a **log status bell** at the top of every tab — blue, orange (warnings) or red (errors) with the
+> count since you last opened the log; tap it to open the log (gateway 0.2.24 or the app's own log without a server).
+>
 > **1.3 (build 31)**: the MOVEs leaderboard is gone from People (and from the gateway's web UI, 0.2.23): mywellness always
 > returned it empty for this centre. Classmates, search and member cards with attendance stay.
 >
@@ -111,7 +114,7 @@
   and score (e.g. *Medium 88/100*), and a page with the checks grouped by area; tap a check for its detail and what to do.
   Same data as the *Security level* card in the gateway's web UI.
 - iCloud sync of settings and classes (not the password).
-- Exportable activity log, walkthrough, version and build.
+- Exportable activity log, walkthrough, version and build. Since build 32 a bell at the top of every tab shows the log status (blue / orange warnings / red errors, with the count of new lines) and opens the log.
 - **Headers** (with the home server): headers sent to the gateway on every request. `CF-Access-Client-Id` and
   `CF-Access-Client-Secret` are ready for Cloudflare Access; add more with **+**. See [Home server](Home-server).
 - **My mywellness profile** (with the home server): photo, first and last name, nickname, email, gender, date of birth with age,

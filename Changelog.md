@@ -3,6 +3,14 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (32) — 2026-12-07
+- **Log status bell** at the top of the four tabs (Classes, Bookings, Centre, More), like the gateway's web UI (0.2.24):
+  blue = no warnings or errors, orange = warnings, red = errors, with the number of lines since you last opened the log on
+  this device (at most 24 h). Tapping it opens the log in a sheet; opening the log turns it blue.
+- With the home server it reads the new `GET /api/v1/log/summary` of gateway 0.2.24 (with an older gateway the bell is
+  hidden); without a server it counts the app's own log.
+- 4 new strings in en/es/fr/de (500 in the catalogue).
+
 ## 1.3.0 (31) — 2026-12-07
 - **People without the leaderboard** ("I don't want to see it any more, neither on the web nor in the app"): the MOVEs
   leaderboard section, its (i) popover and the 🏆 badge next to a member's name are gone, and so is the *MOVEs leaderboard*
