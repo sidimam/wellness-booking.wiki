@@ -3,6 +3,14 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (31) — 2026-12-07
+- **People without the leaderboard** ("I don't want to see it any more, neither on the web nor in the app"): the MOVEs
+  leaderboard section, its (i) popover and the 🏆 badge next to a member's name are gone, and so is the *MOVEs leaderboard*
+  section of a member card. mywellness always returned an empty leaderboard for Wellness Town.
+- The app no longer decodes `bestWeekPosition`, `bestMonthPosition` or a member card's `leaderboard`; the gateway (0.2.23)
+  keeps sending them so builds 29 and 30 keep working.
+- 16 strings removed from the catalogue (496 left).
+
 ## 1.3.0 (30) — 2026-12-07
 - **People**: weekly MOVEs leaderboard only; the week/month switch is gone ("it isn't needed"). The past-weeks picker stays
   when the gateway has saved periods. Header *Weekly MOVEs leaderboard · centre*.
