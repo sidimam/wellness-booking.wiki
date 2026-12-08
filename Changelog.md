@@ -3,6 +3,13 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (33) — 2026-12-08
+- **People: where the data comes from is behind an (i)**, like the gateway's web UI (0.2.24): the fixed note under
+  *Classmates* is gone. The (i) button next to the header opens a popover (a popover on iPhone too) with the same text as
+  the web UI — attendees of the classes you follow or booked, public profile only, everything in the gateway's `people.db` —
+  plus "People you met most often come first."
+- 3 new strings in en/es/fr/de, the old note removed (502 in the catalogue).
+
 ## 1.3.0 (32) — 2026-12-07
 - **Log status bell** at the top of the four tabs (Classes, Bookings, Centre, More), like the gateway's web UI (0.2.24):
   blue = no warnings or errors, orange = warnings, red = errors, with the number of lines since you last opened the log on

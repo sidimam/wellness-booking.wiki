@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 33)**: in People the explanation of where the data comes from sits behind an **(i)** next to *Classmates*,
+> like the gateway's web UI.
+>
 > **1.3 (build 32)**: a **log status bell** at the top of every tab — blue, orange (warnings) or red (errors) with the
 > count since you last opened the log; tap it to open the log (gateway 0.2.24 or the app's own log without a server).
 >
@@ -75,7 +78,8 @@
 - In a class card, the **Participants** section: attendees read live from mywellness with photo, nickname, when they signed up,
   station, and "seen N times" from the gateway's history; private profiles stay anonymous.
 - In More → **People at the centre**: the **classmates** seen in the classes you follow or booked, most frequent first, with
-  search; tapping a person opens a card with the classes they attend and recorded attendance.
+  search; tapping a person opens a card with the classes they attend and recorded attendance. Since build 33 the (i) next
+  to the *Classmates* header explains where the data comes from (it used to be a note under the list).
 - Since build 31 there is no MOVEs leaderboard: mywellness's public service always answered with an empty leaderboard for
   Wellness Town, so the app and the web UI no longer show it. Builds 26–30 still show it; the gateway keeps serving
   `/people/leaderboard` and the `leaderboard` field of a member card for them.
