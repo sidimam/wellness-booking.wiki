@@ -15,6 +15,14 @@ More → **Home server**: address (`https://booking.manieridimambro.it`, or the 
 gateway user name and password (not the mywellness ones). Signing in issues a token for this iPhone, stored in the Keychain; the
 APNs token is registered with the gateway for notifications.
 
+**Pocket ID** (since build 35, with gateway 0.2.25 and Pocket ID configured on it): the form asks the gateway what it accepts at
+that address. From the internet (`https://booking.manieridimambro.it`) it shows only **Sign in with Pocket ID**: the Pocket ID
+page opens inside the app, you confirm with your passkey and come back signed in (PKCE; the app gets a token for your own
+profile only). At home or over the VPN (`http://192.168.0.100:8585`) user name and password stay. Link Pocket ID once,
+from the gateway's web UI at home (*Impostazioni → Pocket ID*) or here in More → Home server → **Pocket ID → Link**; the
+same row shows *Linked* / *Not linked* and offers **Unlink** (with a confirmation). On iOS 17.4 and later the first request
+of that page carries the headers below, so Cloudflare Access with a service token keeps working.
+
 ## Cloudflare Access and other headers (optional)
 If the gateway's public address is protected by Cloudflare Access, the server form already lists the two headers
 `CF-Access-Client-Id` and `CF-Access-Client-Secret`: paste the service token's **Client ID** and **Client Secret**

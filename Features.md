@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 35)**: the Classes filters open sheets like the club's app (start-time slider, trainer photos, rooms);
+> sign in to the home gateway with **Pocket ID** from the internet.
+>
 > **1.3 (build 34)**: in Classes a **strip of days** and **filters** (start time, trainer, room) like the club's app; the
 > list shows one day at a time.
 >
@@ -32,6 +35,10 @@
   *Start time* (morning, afternoon, evening), *Trainer* and *Room*, like the club's app. The list shows the chosen day only.
   Days with no classes for the chosen filters are dimmed; a dot marks days with classes you follow (purple when the club is
   closed). The filter button opens a sheet with *Bookable online only*, the same three filters and *Clear filters*.
+- Since build 35 each filter chip opens its own sheet, like the club's app, with *Clear* and *Apply*: **Start time** is a
+  two-handle slider (From 00:00 – To 23:50), **Trainer** a three-column grid of the club's trainers with their photos (from
+  the gateway 0.2.25; initials when there is no photo), **Room** a checklist. The chosen day is filled with the app colour
+  and today, when not chosen, has a grey background.
 - Search by name, instructor or room; if the chosen day has no results the view moves to the next day that has some.
 - Since 1.3 classes are **cards** in the style of the club's app: image with the start time, name, status, instructor · room,
   duration chip and a **BOOK** button that asks *this class only* or *every Monday at 16:30*. Classes already followed show a

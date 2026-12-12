@@ -3,6 +3,19 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (35) — 2026-12-12
+- **Classes filters like the club's app.** Each chip opens its own sheet with *Clear* and *Apply*: *Start time* with a
+  two-handle slider (From 00:00 – To 23:50, 10-minute steps), *Trainer* with a grid of the club's trainers and their
+  photos (from the gateway, initials when there is no photo), *Room* with checkboxes. Chips read *07:20–14:20*, the
+  trainer's name or *2 Trainers*, *1 Room* / *2 Rooms*. The chosen day is filled with the app colour, today is grey.
+- **Sign in with Pocket ID** (gateway 0.2.25): the server form asks the gateway what it accepts at that address; from the
+  internet it hides user name and password and shows *Sign in with Pocket ID* (passkey in an in-app web session, PKCE);
+  at home and over the VPN the password form stays. More → Home server → *Pocket ID* shows whether the account is linked,
+  with *Link* and *Unlink*.
+- **Home server on Watch, widget, Siri and quick actions**: with the gateway they show *Home gateway active* /
+  *Gateway unreachable* instead of the iPhone engine (which stays off in server mode), without Start/Stop.
+- 21 new strings in en/es/fr/de.
+
 ## 1.3.0 (34) — 2026-12-12
 - **Classes: day picker and filters like the club's app.** At the top, pinned while the list scrolls: the filter button
   (with the number of active filters) and three menus, *Start time* (morning before 12, afternoon 12–18, evening from 18),
