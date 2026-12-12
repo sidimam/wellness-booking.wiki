@@ -3,6 +3,18 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (34) — 2026-12-12
+- **Classes: day picker and filters like the club's app.** At the top, pinned while the list scrolls: the filter button
+  (with the number of active filters) and three menus, *Start time* (morning before 12, afternoon 12–18, evening from 18),
+  *Trainer* and *Room*, built from the classes in the calendar. Below, a strip of days (SAT 12, SUN 13…): days with no
+  classes for the chosen filters are dimmed, a dot marks days with classes you follow (purple when the club is closed).
+- The list shows only the chosen day. An empty day says so and offers *Clear filters*; after a search or a filter leaves
+  the chosen day empty, the view moves to the next day with results.
+- The filter sheet holds *Bookable online only* (it used to be a toolbar button), start time, trainer and room, *Clear
+  filters* and *Done*. Multiple selection works across days.
+- Debug builds started with `-mockGateway` never use the saved mywellness session, sign in or read the calendar directly.
+- 17 new strings in en/es/fr/de (519 in the catalogue).
+
 ## 1.3.0 (33) — 2026-12-08
 - **People: where the data comes from is behind an (i)**, like the gateway's web UI (0.2.24): the fixed note under
   *Classmates* is gone. The (i) button next to the header opens a popover (a popover on iPhone too) with the same text as

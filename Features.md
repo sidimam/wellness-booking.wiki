@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 34)**: in Classes a **strip of days** and **filters** (start time, trainer, room) like the club's app; the
+> list shows one day at a time.
+>
 > **1.3 (build 33)**: in People the explanation of where the data comes from sits behind an **(i)** next to *Classmates*,
 > like the gateway's web UI.
 >
@@ -23,10 +26,13 @@
 > mywellness too, syncing external cancellations, APNs push. Class images. iPhone + Apple Watch only (no iPad).
 
 ## Classes
-- After signing in the app shows **all** the centre's classes for the next N days (default 14), grouped by day, with time,
-  instructor, room, free places and status: *Booked*, *On waiting list*, *Full · waiting list*, *Opens Sat 10 Oct at 05:00*,
-  *Not bookable online*.
-- Search by name, instructor or room; "Bookable online only" filter.
+- After signing in the app shows the centre's classes for the next N days (default 14) with time, instructor, room, free
+  places and status: *Booked*, *On waiting list*, *Full · waiting list*, *Opens Sat 10 Oct at 05:00*, *Not bookable online*.
+- Since build 34 the top of the list, pinned while it scrolls, has a **strip of days** (SAT 12, SUN 13…) and the **filters**
+  *Start time* (morning, afternoon, evening), *Trainer* and *Room*, like the club's app. The list shows the chosen day only.
+  Days with no classes for the chosen filters are dimmed; a dot marks days with classes you follow (purple when the club is
+  closed). The filter button opens a sheet with *Bookable online only*, the same three filters and *Clear filters*.
+- Search by name, instructor or room; if the chosen day has no results the view moves to the next day that has some.
 - Since 1.3 classes are **cards** in the style of the club's app: image with the start time, name, status, instructor · room,
   duration chip and a **BOOK** button that asks *this class only* or *every Monday at 16:30*. Classes already followed show a
   coloured status chip instead.
