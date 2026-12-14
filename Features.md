@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 37)**: Classes no longer stutters when the filters appear, and the whole app is lighter with a full
+> timetable (dates, days and times are no longer worked out from scratch on every redraw).
+>
 > **1.3 (build 36)**: in Classes the filters and the strip of days **hide while you scroll down** and come back when you
 > pull down, like the club's app; the log bell keeps the bar's background and only its icon changes colour.
 >
@@ -44,7 +47,8 @@
   and today, when not chosen, has a grey background.
 - Since build 36 the filters and the strip of days are no longer pinned: at the top of the list they sit in place,
   scrolling down hides them under the coloured bar and pulling down brings them back anywhere in the list (iOS 18 and
-  later; on iOS 17 they stay pinned).
+  later; on iOS 17 they stay pinned). Since build 37 only the bar is redrawn while it moves, so revealing it is smooth
+  even with a full timetable.
 - Search by name, instructor or room; if the chosen day has no results the view moves to the next day that has some.
 - Since 1.3 classes are **cards** in the style of the club's app: image with the start time, name, status, instructor · room,
   duration chip and a **BOOK** button that asks *this class only* or *every Monday at 16:30*. Classes already followed show a

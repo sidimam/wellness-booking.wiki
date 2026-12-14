@@ -3,6 +3,16 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (37) — 2026-12-14
+- **Classes no longer stutters when the filters appear.** In build 36 the position of the sliding bar was state of the whole
+  Classes page, so every scroll step with the bar moving redrew the page (filters, days, counts, list): with ~400 classes
+  one pull re-evaluated it 11 times at ~200 ms each in a Debug build. The position now lives in an observable object that
+  only the bar reads.
+- **Lighter redraws everywhere.** Class start and end dates parsed from text are cached, the club calendar is created once
+  and date formatters are reused per language and format, instead of being rebuilt on every access. One redraw of
+  Classes went from ~200 ms to 6–9 ms (Debug, simulator); the Filters sheet time slider and the automatic refresh every
+  20 seconds no longer freeze scrolling either.
+
 ## 1.3.0 (36) — 2026-12-14
 - **Classes: filters and days hide while you scroll, like the club's app.** At the top of the list they sit in place;
   scrolling down slides them under the coloured bar, pulling down brings them back wherever you are in the list, following
