@@ -3,6 +3,13 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (36) — 2026-12-14
+- **Classes: filters and days hide while you scroll, like the club's app.** At the top of the list they sit in place;
+  scrolling down slides them under the coloured bar, pulling down brings them back wherever you are in the list, following
+  the finger and finishing the movement when you let go (iOS 18 and later; on iOS 17 they stay pinned as before).
+- **Log bell without the coloured capsule**: the button has the bar's background and only the bell icon changes colour
+  (blue, orange, red); the count has the colour of the other bar buttons.
+
 ## 1.3.0 (35) — 2026-12-12
 - **Classes filters like the club's app.** Each chip opens its own sheet with *Clear* and *Apply*: *Start time* with a
   two-handle slider (From 00:00 – To 23:50, 10-minute steps), *Trainer* with a grid of the club's trainers and their

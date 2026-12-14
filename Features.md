@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 36)**: in Classes the filters and the strip of days **hide while you scroll down** and come back when you
+> pull down, like the club's app; the log bell keeps the bar's background and only its icon changes colour.
+>
 > **1.3 (build 35)**: the Classes filters open sheets like the club's app (start-time slider, trainer photos, rooms);
 > sign in to the home gateway with **Pocket ID** from the internet.
 >
@@ -39,6 +42,9 @@
   two-handle slider (From 00:00 – To 23:50), **Trainer** a three-column grid of the club's trainers with their photos (from
   the gateway 0.2.25; initials when there is no photo), **Room** a checklist. The chosen day is filled with the app colour
   and today, when not chosen, has a grey background.
+- Since build 36 the filters and the strip of days are no longer pinned: at the top of the list they sit in place,
+  scrolling down hides them under the coloured bar and pulling down brings them back anywhere in the list (iOS 18 and
+  later; on iOS 17 they stay pinned).
 - Search by name, instructor or room; if the chosen day has no results the view moves to the next day that has some.
 - Since 1.3 classes are **cards** in the style of the club's app: image with the start time, name, status, instructor · room,
   duration chip and a **BOOK** button that asks *this class only* or *every Monday at 16:30*. Classes already followed show a
@@ -131,7 +137,7 @@
   and score (e.g. *Medium 88/100*), and a page with the checks grouped by area; tap a check for its detail and what to do.
   Same data as the *Security level* card in the gateway's web UI.
 - iCloud sync of settings and classes (not the password).
-- Exportable activity log, walkthrough, version and build. Since build 32 a bell at the top of every tab shows the log status (blue / orange warnings / red errors, with the count of new lines) and opens the log.
+- Exportable activity log, walkthrough, version and build. Since build 32 a bell at the top of every tab shows the log status (blue / orange warnings / red errors, with the count of new lines) and opens the log; since build 36 only the bell icon is coloured, on the bar's background.
 - **Headers** (with the home server): headers sent to the gateway on every request. `CF-Access-Client-Id` and
   `CF-Access-Client-Secret` are ready for Cloudflare Access; add more with **+**. See [Home server](Home-server).
 - **My mywellness profile** (with the home server): photo, first and last name, nickname, email, gender, date of birth with age,
