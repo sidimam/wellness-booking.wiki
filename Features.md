@@ -71,6 +71,20 @@
 - Gateway administrators add a closure with **+** (one or more days, all day or a time window, reason), remove it with a swipe,
   and mark a holiday as open (then close it again).
 
+## Vacations and suspended subscriptions (with the home server, gateway ≥ 0.2.26, since 1.3 build 38)
+- *More → Vacanze e sospensioni* (or *Le mie vacanze e sospensioni* at the bottom of the Club tab) lists the upcoming periods
+  of your profiles: date tile (blue = vacation, orange = subscription suspended), first and last day with the number of days,
+  who it is for and how many followed classes it pauses.
+- **+** adds a period: *In vacanza* or *Abbonamento sospeso*, *Dal*, *Più giorni* and *Al*, an optional note and, when you
+  see more than one profile, *Per chi*. A tap on a period edits it; a swipe removes it (*Togli*) or edits it.
+- On those days the gateway makes no booking attempts for those profiles: followed classes become **In vacanza** / *On holiday*
+  (blue, plane) or **Abbonamento sospeso** / *Membership paused* (orange, pause) in Classes, class details, Bookings, on the Watch and in the widget, and go
+  back to waiting by themselves when the period is removed. No push notification is sent for this.
+- Classes already booked inside a period are **not** cancelled: an orange box under the period lists them with **Disdici**
+  (with a confirmation), and saving a period that contains some shows *Lezioni già prenotate*.
+- Each person manages their own periods from the app (administrators too); the gateway web UI (*Impostazioni → Vacanze e
+  sospensioni*) lets an administrator manage everyone's.
+
 ## Scheduler
 - Books at the opening time the centre gives for each class (`bookingOpensOn`; for Wellness Town 3 days before at 05:00).
 - **Days before** and **opening time** can be set in More → Scheduler; with "Follow the centre's schedule" off the app uses only

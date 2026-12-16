@@ -3,6 +3,16 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (38) — 2026-12-16
+- **Vacations and suspended subscriptions** (home server, gateway ≥ 0.2.26). *More → Vacanze e sospensioni* (also linked at
+  the bottom of the Club tab) lists your periods with a date tile (blue for vacation, orange for subscription suspended),
+  days, people and paused classes; **+** adds one (type, first and last day, note, and who it is for when you see more than
+  one profile), a tap edits it, a swipe removes it. On those days the gateway does not book your classes: they show
+  **In vacanza** / *On holiday* or **Abbonamento sospeso** / *Membership paused* (with the note) instead of *Club closed* in Classes, class details, Bookings,
+  on the Watch and in the widget, and go back to waiting when the period is removed. Classes already booked inside the period
+  are not cancelled automatically: they are listed with **Disdici**, and saving a period that contains some shows a notice.
+- With an older gateway the page says it needs 0.2.26.
+
 ## 1.3.0 (37) — 2026-12-14
 - **Classes no longer stutters when the filters appear.** In build 36 the position of the sliding bar was state of the whole
   Classes page, so every scroll step with the bar moving redrew the page (filters, days, counts, list): with ~400 classes
