@@ -3,6 +3,10 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (39) — 2026-12-16
+- **The log bell is green when everything is fine** (it was blue), orange with warnings, red with errors — the same colours
+  as the gateway web UI since 0.2.27. Background and count are unchanged.
+
 ## 1.3.0 (38) — 2026-12-16
 - **Vacations and suspended subscriptions** (home server, gateway ≥ 0.2.26). *More → Vacanze e sospensioni* (also linked at
   the bottom of the Club tab) lists your periods with a date tile (blue for vacation, orange for subscription suspended),
