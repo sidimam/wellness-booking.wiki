@@ -155,7 +155,7 @@
   and score (e.g. *Medium 88/100*), and a page with the checks grouped by area; tap a check for its detail and what to do.
   Same data as the *Security level* card in the gateway's web UI.
 - iCloud sync of settings and classes (not the password).
-- Exportable activity log, walkthrough, version and build. Since build 32 a bell at the top of every tab shows the log status (blue / orange warnings / red errors, with the count of new lines) and opens the log; since build 36 only the bell icon is coloured, on the bar's background; since build 39 it is green instead of blue when there are no warnings or errors.
+- Exportable activity log, walkthrough, version and build. Since build 32 a bell at the top of every tab shows the log status (blue / orange warnings / red errors, with the count of new lines) and opens the log; since build 36 only the bell icon is coloured, on the bar's background; since build 39 it is green instead of blue when there are no warnings or errors; since build 40 it has a white outline and a thin shadow, with darker green and orange.
 - **Headers** (with the home server): headers sent to the gateway on every request. `CF-Access-Client-Id` and
   `CF-Access-Client-Secret` are ready for Cloudflare Access; add more with **+**. See [Home server](Home-server).
 - **My mywellness profile** (with the home server): photo, first and last name, nickname, email, gender, date of birth with age,

@@ -3,6 +3,11 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (40) — 2026-12-16
+- **The log bell is easier to see**: a white outline and a thin shadow, darker green and orange, so it reads on the light
+  glass of the bar with every app colour — the same icon as the gateway web UI since 0.2.28. The bell is now drawn as an
+  image (`BellIcon`), because a symbol inside the bar's single `Text` can only have one colour.
+
 ## 1.3.0 (39) — 2026-12-16
 - **The log bell is green when everything is fine** (it was blue), orange with warnings, red with errors — the same colours
   as the gateway web UI since 0.2.27. Background and count are unchanged.
