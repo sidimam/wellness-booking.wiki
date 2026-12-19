@@ -3,6 +3,17 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (41) — 2026-12-19
+- **More is laid out like Settings.** On iPhone: a list of topics with coloured icons (a card with the user and the
+  gateway at the top, then the gateway topics, the app topics, the log and Information); each topic opens its own page and
+  can drill down further. On iPad: two columns like iPad Settings, topics on the left and the page on the right, drilling
+  down inside the right column. Values next to the topics (vacations, security score, theme, language, iCloud). Without
+  the home server: mywellness account, Club, Scheduler and watching. New strings translated into the five languages.
+- **The app runs natively on iPad.** Until build 40 it was iPhone-only (`TARGETED_DEVICE_FAMILY` 1) and iPadOS showed it in
+  an iPhone-sized window, so the two columns could never appear. The app and the widget now target iPhone and iPad, with
+  all four orientations on iPad (needed by iPadOS windowing); iPhone stays portrait. Classes, Bookings, Club and the class
+  sheet were checked at full width, in landscape and in dark mode on the iPad Pro 13 simulator.
+
 ## 1.3.0 (40) — 2026-12-16
 - **The log bell is easier to see**: a white outline and a thin shadow, darker green and orange, so it reads on the light
   glass of the bar with every app colour — the same icon as the gateway web UI since 0.2.28. The bell is now drawn as an

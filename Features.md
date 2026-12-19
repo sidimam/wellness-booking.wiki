@@ -1,5 +1,8 @@
 # Features
 
+> **1.3 (build 41)**: **More is laid out like Settings** (a list of topics with drill-down pages on iPhone, two columns on
+> iPad), and the app now runs **natively on iPad** (until build 40 it was iPhone-only and ran in an iPhone-sized window).
+>
 > **1.3 (build 37)**: Classes no longer stutters when the filters appear, and the whole app is lighter with a full
 > timetable (dates, days and times are no longer worked out from scratch on every redraw).
 >
@@ -146,6 +149,15 @@
 - Quick actions from the Home Screen icon (long press): Start/Stop, Bookings, Classes.
 
 ## More
+Since build 41 the More tab is laid out like the **Settings** app. On iPhone it is a list of topics with coloured icons —
+at the top a card with the signed-in user and the gateway (like the Apple Account card), then the gateway topics (My
+mywellness profile, People at the centre, mywellness profiles, Scheduler and watching, Vacations and suspensions, Gateway
+security), then the app (Notifications, Appearance, Language, iCloud), then Activity log and Information — and each topic
+opens its own page, which can go one level further (for example Home server → Headers). On iPad it starts in two columns
+like iPad Settings: topics on the left, the chosen page on the right, which drills down inside the right column. Values
+are shown next to the topics (vacation count, security score, theme, language, iCloud). Without the home server the
+gateway topics are replaced by mywellness account, Club and Scheduler and watching. In a narrow iPadOS window More
+falls back to the iPhone list.
 - mywellness account (Keychain, compatible with iCloud Passwords AutoFill).
 - App colour with alternate icon (8 colours, Icon Composer for iOS 26+), light/dark/system theme, language (Italian, English,
   Spanish, French, German). **Black** (since build 29) has a dark header with teal titles and buttons and a black icon with a
