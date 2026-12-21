@@ -3,6 +3,16 @@
 App versions as uploaded to TestFlight (version and build). The repository keeps the detailed log of every commit in
 [`changelog.md`](https://github.com/sidimam/wellness-booking/blob/main/changelog.md).
 
+## 1.3.0 (42) — 2026-12-21
+- **UNBOOK in the class card.** Since the club-style look (build 28) the class card had no way to cancel a booking (only
+  *Remove* for followed classes, nothing for bookings made in the Technogym app), and swiping a row in Bookings was the only,
+  hidden, way. Now a booked class that has not ended shows a red **UNBOOK** button with a confirmation; for a recurring class
+  the confirmation also offers *Cancel and stop recurrence*. A spinner shows until the gateway answers, then the card closes.
+- **Bookings rows open the card** on tap; long press shows an *Unbook* menu; the swipe button is red; VoiceOver reads each
+  booking as one button. Followed classes open their card (selected profile) and have a menu with *Unbook* and *Remove*.
+- **Cancelling uses the class's profile**: in the list with several profiles it used to send the selected profile.
+- Three new strings translated into the five languages.
+
 ## 1.3.0 (41) — 2026-12-19
 - **More is laid out like Settings.** On iPhone: a list of topics with coloured icons (a card with the user and the
   gateway at the top, then the gateway topics, the app topics, the log and Information); each topic opens its own page and

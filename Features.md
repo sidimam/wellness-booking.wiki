@@ -1,5 +1,9 @@
 # Features
 
+> **1.3 (build 42)**: a booked class has a red **UNBOOK** button at the bottom of its card, as in the Technogym app (with
+> a confirmation; for a recurring class, cancel just this one or also stop the recurrence). In Bookings a tap opens the
+> class card; swipe left (now red) and the long-press *Unbook* menu are still there.
+>
 > **1.3 (build 41)**: **More is laid out like Settings** (a list of topics with drill-down pages on iPhone, two columns on
 > iPad), and the app now runs **natively on iPad** (until build 40 it was iPhone-only and ran in an iPhone-sized window).
 >
@@ -125,6 +129,14 @@
   `/people/leaderboard` and the `leaderboard` field of a member card for them.
 - The data is mywellness public data (nickname, photo, private profile) and stays in the gateway's SQLite database on the NAS
   (`people.db`); the gateway reads it at low frequency, without touching booking.
+
+## Cancelling a booking
+- In a class card (from Classes or Bookings), a booked class that has not ended shows **UNBOOK** (red) at the bottom, for
+  bookings made by the gateway and in the Technogym app alike. The confirmation offers *Cancel on mywellness* and, for a
+  class of a weekly recurrence, *Cancel and stop recurrence* (this class and the future ones of the series).
+- In Bookings: tap a booking to open its card, long-press for the *Unbook* menu, or swipe left. Followed classes open
+  their card too (selected profile) and have a menu with *Unbook* and *Remove*.
+- With the home server the cancellation uses the class's own profile, also in the list that shows several profiles.
 
 ## Recurrences
 - With the home server, *Remove* and *Stop recurrence* also cancel on mywellness (booking or waiting list) the removed classes,
